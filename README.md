@@ -45,7 +45,3 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Taco-git&show_icons=true&hide_border=true&theme=dark&icon_color=9FEF00&title_color=9FEF00" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Taco-git&layout=compact&hide_border=true&theme=dark&title_color=9FEF00" />
 </div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Taco-git&theme=matrix&no-frame=true&column=7&margin-w=5" />
-</div>
