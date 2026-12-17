@@ -2,7 +2,7 @@
 
 Cybersecurity grad working toward red teaming and security research.
 
-- 🏆 1st in Florida, National Cyber League 2025
+- 🏆 1st in Florida, National Cyber League Team Game 2025
 - 📈 99th percentile nationally, NCL Spring 2026 Individual Game
 - 🎓 B.S. Cybersecurity, University of Tampa
 - 📜 CompTIA Security+ | Studying for PJPT
