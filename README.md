@@ -9,7 +9,7 @@
 
 <!-- Replace # with your real links, or delete a badge you don't want -->
 <p align="center">
-  <a href="(https://www.linkedin.com/in/jose-montealegre/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="[https://www.linkedin.com/in/jose-montealegre/]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://app.hackthebox.com/profile/YOUR-ID"><img src="https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" /></a>
 </p>
 
